@@ -1,0 +1,10 @@
+Method,ModelNet40 5-Way 1-Shot,ModelNet40 5-Way 5-Shot,ShapeNet 5-Way 1-Shot,ShapeNet 5-Way 5-Shot
+ProtoNet,65.31,79.04,65.96,78.77
+RelationNet,64.11,75.75,65.88,76.25
+GNN,59.69,76.06,64.98,76.14
+Meta Learner,58.69,76.60,62.64,73.10
+MetaNet,64.99,79.54,65.08,77.81
+PointNet + ProtoNet,65.31,79.04,65.96,78.77
+PointCNN + ProtoNet,60.38,76.95,64.02,76.34
+PointNet++ + ProtoNet,64.96,83.66,66.33,80.95
+Proposed (3DFFL),73.8,87.55,72.81,82.68

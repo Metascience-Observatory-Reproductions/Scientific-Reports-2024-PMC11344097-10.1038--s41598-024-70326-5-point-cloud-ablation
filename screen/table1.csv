@@ -1,0 +1,15 @@
+Method,ModelNet40 5-Way 1-Shot,ModelNet40 5-Way 5-Shot,ShapeNet 5-Way 1-Shot,ShapeNet 5-Way 5-Shot
+ProtoNet,77.55,82.95,71.75,78.25
+GGCN,38.56,43.35,39.56,41.39
+Self Supervised FSL,53.15,61.63,52.26,57.13
+3D CapsNet,32.39,39.19,29.68,34.29
+Point-BERT,69.41,86.83,73.92,82.86
+PointGPT,76.12,88.92,72.12,82.41
+MetaOptaNet,67.05,85.05,68.27,81.06
+Feng et al.,61.36,73.2,65.09,75.89
+Cascade Graph Neural Networks,59.91,71.45,63.91,75.42
+Luo et al.,71.44,86.78,69.19,83.37
+Mangla et al.,69.73,83.25,68.53,79.71
+Chen et al.,71.33,85.27,70.16,81.08
+Ye et al.,75.70,87.15,73.57,83.24
+Proposed (3DFFL),73.80,87.55,72.81,82.68

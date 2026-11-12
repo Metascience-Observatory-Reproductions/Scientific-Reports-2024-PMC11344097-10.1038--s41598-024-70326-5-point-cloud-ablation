@@ -1,0 +1,19 @@
+row,Backbone,Method,A,S,ModelNet40 5-Way 1-Shot,ModelNet40 5-Way 5-Shot
+1,PointNet,ProtoNet,✓,,55.69,74.02
+2,PointNet,ProtoNet,,✓,62.37,79.58
+3,PointNet,ProtoNet,✓,✓,57.86,86.16
+4,PointNet,Relationnet,,✓,55.54,75.29
+5,PointNet,Relationnet,✓,,50.67,54.84
+6,PointNet,Relationnet,✓,✓,59.59,74.16
+7,PointNet++,ProtoNet,✓,,51.23,34.06
+8,PointNet++,ProtoNet,,✓,69.46,65.65
+9,PointNet++,ProtoNet,✓,✓,73.80,87.55
+10,PointNet++,Relationnet,✓,,49.06,84.10
+11,PointNet++,Relationnet,,✓,65.44,58.50
+12,PointNet++,Relationnet,✓,✓,54.89,52.01
+13,DGCNN,ProtoNet,✓,,56.47,42.92
+14,DGCNN,ProtoNet,,✓,70.81,73.78
+15,DGCNN,ProtoNet,✓,✓,36.52,54.52
+16,DGCNN,Relationnet,,✓,37.17,61.32
+17,DGCNN,Relationnet,✓,,34.48,28.04
+18,DGCNN,Relationnet,✓,✓,67.08,64.30
