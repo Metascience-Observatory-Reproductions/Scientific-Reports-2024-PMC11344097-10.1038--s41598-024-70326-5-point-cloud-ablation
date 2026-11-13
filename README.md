@@ -196,8 +196,8 @@ cover the rest of the reproduction.
 
 | block | where | Python (NumPy) | MATLAB / R | stream positions | values reproduced |
 |---|---|---|---|---|---|
-| F1B1 | Table 4, column 'ModelNet40 / 5-Way 1-Shot' | `np.random.seed(0)`, then `33.67 + 40.13 * np.random.random_sample(18)` | `rng(0)`, then `33.67 + 40.13 * rand(18, 1)` | 0–17 | 17 of 17 |
-| F1B2 | Table 4, column '5-Way 5-Shot' | `np.random.seed(0)`, then `26.9 + 60.55 * np.random.random_sample(36)` | `rng(0)`, then `26.9 + 60.55 * rand(36, 1)` | 18–35 | 17 of 17 |
+| F1B1 | Table 4, column 'ModelNet40 / 5-Way 1-Shot' | `np.random.seed(0)`, then `33.67 + 40.13 * np.random.random_sample(18)` | — | 0–17 | 17 of 17 |
+| F1B2 | Table 4, column '5-Way 5-Shot' | `np.random.seed(0)`, then `26.9 + 60.55 * np.random.random_sample(36)` | — | 18–35 | 17 of 17 |
 
 - **Stream positions** are 0-based draws after seeding. A block starting at position *k* takes
   the values that follow the first *k* draws; the code draws through the block's last position
